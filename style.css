@@ -1,0 +1,49 @@
+ body {
+    font-family: Arial;
+    background: #fafafa;
+    padding: 20px;
+}
+
+h1 { text-align: center; }
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tarjeta {
+    background: white;
+    width: 250px;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px #0003;
+}
+
+.foto {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.foto-grande {
+    width: 400px;
+    display: block;
+    margin: 20px auto;
+}
+
+.btn, .btn-ver, .btn-eliminar {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #0077ff;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.btn-eliminar {
+    background: #d90000;
+}

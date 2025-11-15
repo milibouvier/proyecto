@@ -1,0 +1,26 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Recetario</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<h1>Recetario</h1>
+
+<a href="/agregar" class="btn">Agregar receta</a>
+
+<div class="contenedor">
+    {% for r in recetas %}
+    <div class="tarjeta">
+        <img src="{{ r.imagen }}" class="foto">
+        <h3>{{ r.titulo }}</h3>
+        <a href="/receta/{{ r.id }}" class="btn-ver">Ver</a>
+        <a href="/eliminar/{{ r.id }}" class="btn-eliminar">Eliminar</a>
+    </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>
